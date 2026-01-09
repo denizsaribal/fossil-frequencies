@@ -1,0 +1,63 @@
+/* Basic page settings */
+body {
+  background-color: #0a0a0a; /* Dark background */
+  color: #a8d5ba; /* Pale green text */
+  font-family: 'Courier New', monospace; /* Monospace font for archive/computer feel */
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+/* Headings */
+h1, h2 {
+  color: #c0f0c0; /* Slightly brighter green for headings */
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+/* Main content container */
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 2rem;
+}
+
+/* Blog post sections */
+section {
+  margin-bottom: 4rem;
+  border-left: 2px solid #4f7f66; /* Subtle decorative line */
+  padding-left: 1rem;
+}
+
+/* Links / buttons */
+.button {
+  display: inline-block;
+  margin: 1rem;
+  padding: 1rem 2rem;
+  background-color: #112211; /* Dark green button background */
+  color: #a8d5ba;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+.button:hover {
+  background-color: #1a331a;
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  filter: grayscale(100%) contrast(120%); /* Black & white, high contrast */
+  margin: 2rem 0;
+  border: 1px solid #4f7f66;
+}
+
+/* Radio logs styling */
+.radio-log {
+  background-color: rgba(20, 40, 20, 0.3); /* Semi-transparent background */
+  padding: 1rem;
+  border-radius: 6px;
+  font-style: italic;
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Radio Logs</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Radio Logs</h1>
+  </header>
+
+  <main>
+    <section class="radio-log" id="log1">
+      <h2>“If You Can Hear Me”</h2>
+      <button onclick="playRadio(1)">Play</button>
+      <p id="text1"></p>
+      <audio id="audio1" src="assets/radio1.mp3"></audio>
+    </section>
+
+    <section class="radio-log" id="log2">
+      <h2>“Something Is Changing”</h2>
+      <button onclick="playRadio(2)">Play</button>
+      <p id="text2"></p>
+      <audio id="audio2" src="assets/radio2.mp3"></audio>
+    </section>
+
+  </main>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
